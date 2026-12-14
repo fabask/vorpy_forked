@@ -23,6 +23,7 @@ ELEMENT_COLORS = {
     "F": "#62c96f",
     "CL": "#62c96f",
 }
+# Bookmark VDW_RADII 1 here
 VDW_RADII = {
     "H": 1.20,
     "C": 1.70,

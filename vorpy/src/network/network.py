@@ -447,6 +447,12 @@ class Network:
         self.build_surfaces(not limit_mem)
         # Analyze the network
         self.analyze()
+        # print(dir(self))
+        # print(vars(self))
+        # print("balls\n",self.balls)
+        # print("verts\n",self.verts)
+        # print("edges\n",self.edges)
+        # print("surfs\n",self.surfs)
 
         # Stop the timer and measure the time
         self.metrics['tot'] = now() - self.metrics['start']

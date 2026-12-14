@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 
 from vorpy.workbench.domain import AnalysisResult, Atom, Bond
-
+# Bookmark VDW_RADII / DSPLAY_RADII / COVALENT_RADII 2 here
 DISPLAY_RADII = {
     "H": 0.23, "C": 0.36, "N": 0.34, "O": 0.33,
     "P": 0.42, "S": 0.40, "F": 0.32, "CL": 0.40,

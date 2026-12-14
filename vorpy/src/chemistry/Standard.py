@@ -18,7 +18,7 @@ The radii values are used for:
 Note: All radii values are in Angstroms (Å)
 """
 
-
+# Bookmark element_radii 3 (used for calculations)
 element_radii = {
     'H': 1.30, 'HE': 1.40, 'LI': 0.76, 'BE': 0.45, 'B': 1.92, 'C': 1.80, 'N': 1.60, 'O': 1.50, 'F': 1.33,
     'NE': 1.54, 'NA': 1.02, 'MG': 0.72, 'AL': 0.60, 'SI': 2.10, 'P': 1.90, 'S': 1.90, 'CL': 1.81, 'AR': 1.88,

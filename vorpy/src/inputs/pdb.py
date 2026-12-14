@@ -148,6 +148,7 @@ def read_pdb(sys, file=None):
             if sys.type == 'foam' or sys.type == 'coarse':
                 # Get the radius
                 rad = float(line[60:66])
+                # print(rad)
                 # If the radius is 0
                 if rad == 0:
                     # Set the radius to 0.001

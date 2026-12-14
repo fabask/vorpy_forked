@@ -256,10 +256,14 @@ def make_atom(system=None, location=None, radius=None, index='', name='ball', re
 
     }
     # Get the element and radius if not provided
+    # print(atom['element'])
+    print(atom['rad'])
+    # print(atom)
     if atom['element'] is None:
         atom['element'] = get_element(atom)
     # Get the radius if not provided
     if atom['rad'] is None:
         atom['rad'] = get_radius(atom)
+        # print(atom['rad'])
     # Return the atom dictionary
     return atom
