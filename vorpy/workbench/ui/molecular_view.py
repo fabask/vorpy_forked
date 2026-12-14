@@ -172,8 +172,10 @@ class MolecularView(QWidget):
             # Use the editable atom radius for every category, including waters and ions.
             # The small scale factor keeps the display legible while preserving edits.
             cloud["radius"] = np.asarray(
-                [atom.radius * 1.25 for atom in element_atoms]
+                [atom.radius * 1.0 for atom in element_atoms]
             )
+            # print(element_atoms)
+            # print(cloud["radius"])
             glyphs = cloud.glyph(scale="radius", orient=False, geom=unit_sphere)
             opacity = (
                 self._water_opacity if category == "waters" else self._molecule_opacity
@@ -199,7 +201,7 @@ class MolecularView(QWidget):
                     np.asarray([atom.position for atom in element_atoms])
                 )
                 vdw_cloud["radius"] = np.asarray(
-                    [atom.radius * 1.25 for atom in element_atoms]
+                    [atom.radius * 1.0 for atom in element_atoms]
                 )
                 vdw_actor = self.plotter.add_mesh(
                     vdw_cloud.glyph(scale="radius", orient=False, geom=unit_sphere),

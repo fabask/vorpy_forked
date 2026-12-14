@@ -70,7 +70,8 @@ def load_pdb(path: Path) -> AnalysisResult:
                     residue_name=line[17:20].strip(),
                     residue_sequence=line[22:26].strip(),
                     chain=line[21:22].strip(),
-                    radius=DISPLAY_RADII.get(element, 0.36),
+                    # radius=DISPLAY_RADII.get(element, 0.36),
+                    radius=float(line[60:66])
                 ))
                 serial_to_index[serial] = index
             elif record == "CONECT":
